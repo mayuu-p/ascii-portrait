@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#050506" />
+  <meta name="description" content="Mayuu’s personal living ASCII portrait studio." />
+  <title>Mayuu | Living ASCII Portrait</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="portrait" aria-label="An animated portrait drawn with ASCII characters"></canvas>
+  <div id="welcome" hidden>
+    <div class="eyebrow">MAYUU • DIGITAL ART EXPERIMENT</div>
+    <h1>Living ASCII Portrait</h1>
+    <p>Turn your photo into a living portrait made from glowing characters.<br />
+       Your photo stays on this device — it is never uploaded.</p>
+    <label class="button">Choose your photo<input id="picker" type="file" accept="image/*" hidden /></label>
+    <p class="small">or drag and drop a photo anywhere</p>
+    <p class="tips">Move your finger or cursor • Tap to create ripples • Press T to change theme</p>
+  </div>
+  <div id="toast" hidden></div>
+  <script src="portrait.js"></script>
+  <script src="my-portrait.js" onerror="this.remove()"></script>
+  <script src="animated-ascii.js"></script>
+</body>
+</html>
