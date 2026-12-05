@@ -1,0 +1,7 @@
+# Personal photo is embedded locally and must never be committed by default
+my-portrait.js
+*.jpg
+*.jpeg
+*.png
+*.webp
+.DS_Store
